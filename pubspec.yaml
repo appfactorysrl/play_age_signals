@@ -1,8 +1,7 @@
 name: play_age_signals
 description: "Flutter library to interact with Google Play Age Signals"
 version: 0.0.1
-homepage:
-
+repository: https://github.com/appfactorysrl/play_age_signals
 environment:
   sdk: ^3.9.2
   flutter: '>=3.3.0'
